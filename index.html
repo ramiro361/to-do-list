@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To Do List</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="./img/logo.svg" alt="Logo">
+    </header>
+
+    <div class="input-wrapper">
+        <input type="text" id="task" placeholder="Adicione uma nova tarefa"/>
+
+        <button id="createButton">
+            Criar
+            <img src="/img/criarbtn.svg" alt="Sinal de Mais">
+        </button>
+    </div>
+    
+    <main>
+        <div class="card">
+            <div class="titles">
+                <p>
+                    Tarefas criadas
+                    <span id="tasks-created"></span>
+                </p>
+                <p>
+                    Concluídas
+                    <span id="tasks-done"></span>
+                </p>
+            </div>
+            <section class="no-tasks">
+                <img src="./img/img1.png" alt="Imagem de uma prancheta">
+                <div>
+                    <p>Você ainda não tem tarefas cadastradas</p>
+                    <p>Crie tarefas e organize seus itens a fazer</p>
+                </div>
+            </section>
+            <section class="with-tasks hidden">
+                
+            </section>
+        </div>
+    </main>
+</body>
+</html>
